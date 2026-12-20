@@ -1,0 +1,6 @@
+{
+  "name": "Blanket Run",
+  "description": "Winter donation and logistics management platform with concurrency-safe inventory reservations, role-based operations, and deployable AWS serverless backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
